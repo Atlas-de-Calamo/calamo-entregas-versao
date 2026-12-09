@@ -1,5 +1,5 @@
 {
-  "versao": "1.0.5",
-  "notas": "Rolagem, escala de tela, cronômetro, gerenciar padrões e desinstalador",
+  "versao": "1.0.6",
+  "notas": "Vários padrões por tipo de entrega e botão MOVER",
   "download": "https://github.com/Atlas-de-Calamo/calamo-entregas/releases/latest"
 }
